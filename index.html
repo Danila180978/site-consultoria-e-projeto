@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danila Takaki | Projetos de Iluminação</title>
+    
+    <!-- Fontes de Luxo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        // Suas cores OKLCH convertidas para Hexadecimal
+                        'fundo': '#fdfdfb',
+                        'texto': '#2d2d2d',
+                        'primaria': '#a67c52', // Dourado Mate
+                        'destaque': '#d4af37', // Dourado Brilho
+                    },
+                    fontFamily: {
+                        serif: ['Cormorant Garamond', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body { background-color: #fdfdfb; color: #2d2d2d; scroll-behavior: smooth; }
+        .gradiente-dourado { background: linear-gradient(135deg, #a67c52 0%, #d4af37 100%); }
+        .hero-overlay { background: linear-gradient(to bottom, rgba(0,0,0,0.7), rgba(0,0,0,0.4), rgba(0,0,0,0.8)); }
+    </style>
+</head>
+<body class="font-sans">
+
+    <!-- Menu Superior -->
+    <header class="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="text-xl md:text-2xl font-serif font-bold tracking-[0.2em] text-texto">DANILA TAKAKI</div>
+            <nav class="hidden md:flex gap-8 text-xs uppercase tracking-widest font-semibold">
+                <a href="#processo" class="hover:text-destaque transition">Processo</a>
+                <a href="#investimento" class="hover:text-destaque transition">Investimento</a>
+                <a href="#depoimentos" class="hover:text-destaque transition">Depoimentos</a>
+            </nav>
+            <a href="#investimento" class="bg-texto text-white px-6 py-2 text-xs uppercase tracking-widest hover:bg-black transition">Consultoria</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center text-white">
+        <div class="absolute inset-0 z-0">
+            <!-- Imagem de fundo de alta qualidade -->
+            <img src="https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?q=80&w=2070" class="w-full h-full object-cover" alt="Iluminação Residencial">
+            <div class="absolute inset-0 hero-overlay"></div>
+        </div>
+        
+        <div class="relative z-10 max-w-5xl mx-auto px-6 text-center">
+            <span class="inline-block px-4 py-1 border border-white/30 rounded-full text-[10px] uppercase tracking-[0.3em] mb-8">Atendimento Remoto em todo o Brasil</span>
+            <h1 class="font-serif text-5xl md:text-7xl mb-8 leading-tight">O projeto de iluminação que evita o <span class="text-destaque italic">quebra-quebra</span>.</h1>
+            <p class="text-lg md:text-xl text-white/80 mb-12 max-w-2xl mx-auto font-light leading-relaxed">Defina pontos de luz, cenas e circuitos antes do gesso. Sofisticação e conforto visual com precisão técnica.</p>
+            <div class="flex flex-col md:flex-row gap-5 justify-center">
+                <a href="#investimento" class="gradiente-dourado px-12 py-5 rounded-sm text-white uppercase tracking-[0.2em] text-xs font-bold hover:opacity-90 transition shadow-xl">Quero meu projeto</a>
+                <a href="#processo" class="border border-white/40 px-12 py-5 rounded-sm text-white uppercase tracking-[0.2em] text-xs font-bold hover:bg-white/10 transition">Como funciona</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Problema -->
+    <section class="py-24 px-6 bg-white">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="font-serif text-3xl md:text-4xl mb-8 text-texto">Por que você precisa de um projeto luminotécnico?</h2>
+            <p class="text-gray-600 leading-relaxed text-lg">Muitas reformas param no "achismo". O resultado são ambientes com sombras no rosto, cores distorcidas e custos extras com retrabalho no gesso. Eu entrego a <strong>segurança técnica</strong> para que sua única preocupação seja desfrutar do novo lar.</p>
+        </div>
+    </section>
+
+    <!-- Processo -->
+    <section id="processo" class="py-24 px-6 bg-fundo">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-20">
+                <h2 class="font-serif text-4xl md:text-5xl mb-4">Metodologia</h2>
+                <div class="w-20 h-0.5 bg-destaque mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-4 gap-12">
+                <div class="text-center group">
+                    <div class="text-5xl mb-6 text-destaque font-serif opacity-30 group-hover:opacity-100 transition">01</div>
+                    <h3 class="text-lg font-bold mb-3 uppercase tracking-widest">Briefing</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Entendemos sua rotina e as necessidades de cada ambiente da casa.</p>
+                </div>
+                <div class="text-center group">
+                    <div class="text-5xl mb-6 text-destaque font-serif opacity-30 group-hover:opacity-100 transition">02</div>
+                    <h3 class="text-lg font-bold mb-3 uppercase tracking-widest">Estudo</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Criação do conceito, camadas de luz e circuitos inteligentes.</p>
+                </div>
+                <div class="text-center group">
+                    <div class="text-5xl mb-6 text-destaque font-serif opacity-30 group-hover:opacity-100 transition">03</div>
+                    <h3 class="text-lg font-bold mb-3 uppercase tracking-widest">Entrega</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Planta detalhada, guia de cenas e especificações técnicas completas.</p>
+                </div>
+                <div class="text-center group">
+                    <div class="text-5xl mb-6 text-destaque font-serif opacity-30 group-hover:opacity-100 transition">04</div>
+                    <h3 class="text-lg font-bold mb-3 uppercase tracking-widest">Suporte</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Acompanhamento via WhatsApp durante a compra e instalação.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Investimento -->
+    <section id="investimento" class="py-24 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-4xl md:text-5xl mb-4">Investimento</h2>
+                <p class="text-gray-400 uppercase tracking-widest text-xs">Soluções sob medida para o seu projeto</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 items-center">
+                <!-- Card 1 -->
+                <div class="bg-fundo p-10 border border-gray-100 shadow-sm hover:shadow-lg transition">
+                    <h3 class="font-serif text-2xl mb-2">Consultoria Express</h3>
+                    <div class="text-3xl font-bold mb-8 text-texto">R$ 497</div>
+                    <ul class="text-sm space-y-4 mb-12 text-gray-500">
+                        <li>• Reunião online de 1h</li>
+                        <li>• Análise de 1 ambiente</li>
+                        <li>• Lista de compras técnica</li>
+                    </ul>
+                    <a href="https://mpago.la/2QnUXhY" target="_blank" class="block text-center border border-texto py-4 uppercase text-[10px] font-bold tracking-[0.2em] hover:bg-texto hover:text-white transition">Contratar</a>
+                </div>
+
+                <!-- Card 2 (Destaque) -->
+                <div class="bg-texto text-white p-12 shadow-2xl relative z-10">
+                    <div class="absolute top-0 right-0 bg-destaque px-4 py-1 text-[9px] uppercase font-bold tracking-widest">Mais Procurado</div>
+                    <h3 class="font-serif text-3xl mb-2">Projeto Completo</h3>
+                    <div class="text-4xl font-bold mb-8 text-destaque">R$ 1.497</div>
+                    <ul class="text-sm space-y-5 mb-12 text-white/70">
+                        <li>• Até 6 ambientes</li>
+                        <li>• Planta luminotécnica detalhada</li>
+                        <li>• Guia de cenas e circuitos</li>
+                        <li>• 2 revisões inclusas</li>
+                        <li>• Suporte via WhatsApp</li>
+                    </ul>
+                    <a href="https://mpago.la/1z5aU2b" target="_blank" class="block text-center gradiente-dourado py-5 uppercase text-xs font-bold tracking-[0.2em] hover:opacity-90 transition shadow-lg">Garantir meu projeto</a>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-fundo p-10 border border-gray-100 shadow-sm hover:shadow-lg transition">
+                    <h3 class="font-serif text-2xl mb-2">Projeto Premium</h3>
+                    <div class="text-3xl font-bold mb-8 text-texto">R$ 2.997</div>
+                    <ul class="text-sm space-y-4 mb-12 text-gray-500">
+                        <li>• Ambientes ilimitados</li>
+                        <li>• Detalhamento de automação</li>
+                        <li>• Suporte prioritário 60 dias</li>
+                    </ul>
+                    <a href="https://mpago.la/1m8HYio" target="_blank" class="block text-center border border-texto py-4 uppercase text-[10px] font-bold tracking-[0.2em] hover:bg-texto hover:text-white transition">Contratar</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section id="depoimentos" class="py-32 px-6 bg-fundo">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="mb-10 flex justify-center gap-1">
+                <span class="text-destaque text-2xl">★★★★★</span>
+            </div>
+            <h2 class="font-serif text-3xl md:text-5xl mb-12 italic leading-snug">"A Danila transformou minha percepção de casa. A iluminação trouxe um aconchego que eu não sabia que era possível. Cada cena de luz valoriza um detalhe diferente."</h2>
+            <p class="uppercase tracking-[0.3em] text-[10px] font-bold text-texto">Mariana S. — Proprietária em São Paulo</p>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="py-20 px-6 border-t border-gray-100 text-center bg-white">
+        <div class="text-2xl font-serif font-bold tracking-[0.3em] text-texto mb-6">DANILA TAKAKI</div>
+        <div class="flex justify-center gap-8 mb-10 text-[10px] uppercase tracking-widest font-semibold text-gray-400">
+            <a href="https://instagram.com/danilatakaki" target="_blank" class="hover:text-destaque transition">Instagram</a>
+            <span>•</span>
+            <a href="mailto:contato@danilatakaki.com.br" class="hover:text-destaque transition">E-mail</a>
+        </div>
+        <p class="text-[10px] text-gray-300 uppercase tracking-[0.2em]">© 2024 Danila Takaki | Lighting Design Residencial | Todos os direitos reservados</p>
+    </footer>
+
+</body>
+</html>
